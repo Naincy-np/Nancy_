@@ -1,10 +1,9 @@
 #include <stdio.h>
 int main(){
-    printf("HELLO NAINCY\n");
-    printf("I LOVE ITT\n");
-    printf("AS I DOWNLOADED EVERYTHING\n");
-    printf("NOW I WILL WRITE CODE HERE\n");
-    printf("heheheeeehahaheehaaheehaaaa\n");
-    printf("I love you Naincy Pandey\n");
+   int a,b;
+   scanf("%d %d",&a,&b);
+   printf("Numbers= %d,%d\n",a,b);
+   printf("Sum = %d\n",a+b);
+   printf("Substraction = %d\n",a-b);
     return 0;
 }
